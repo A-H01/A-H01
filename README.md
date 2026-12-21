@@ -1,78 +1,64 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=8EF718&center=true&vCenter=true&width=600&lines=Hey+there!+%F0%9F%91%8B;I%27m+Abdurahman+%E2%80%94+AI+Engineer+%F0%9F%A4%96;Building+LLM+apps%2C+AI+agents+%26+vision+systems)](https://git.io/typing-svg)
+<img src="header.svg" width="100%" alt="Abdurahman Almuhammad, AI Engineer. Production GenAI for Arabic: RAG, agents, evaluation, and multimodal models." />
 
-<p>
-<b>AI Engineer</b> building <b>LLM-powered applications</b>, <b>AI agents</b>, and <b>Computer Vision</b> systems,<br/>
-turning models into real, working products 🚀
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-8EF718?style=for-the-badge)](https://linkedin.com/in/almuhammad)
+[![Email](https://img.shields.io/badge/Email-8EF718?style=for-the-badge&logo=gmail&logoColor=0B0F0A)](mailto:almuhammad.ab@gmail.com)
 
 </div>
 
----
+I'm an **AI Engineer at Elm**, building production generative AI for **Arabic, legal, and government** domains. Most of my work is the part between a model and a product people can trust: retrieval that follows legal reasoning, evaluation loops that find where a model is weak, and the data that fixes it.
 
-## 🤖 About Me
+<div align="center">
+<table>
+<tr>
+<td align="center" width="25%"><h3>63% → 92%</h3><sub>retrieval accuracy on a<br/>legal RAG system</sub></td>
+<td align="center" width="25%"><h3>4+</h3><sub>legal AI products running<br/>on that retrieval layer</sub></td>
+<td align="center" width="25%"><h3>0.92 Dice</h3><sub>optic disc and cup<br/>segmentation, GlaucoVision</sub></td>
+<td align="center" width="25%"><h3>1st of 16</h3><sub>teams, Samsung<br/>Innovation Campus</sub></td>
+</tr>
+</table>
+</div>
 
-- 🧑‍💻 **AI Engineer** with a background in **Computer Engineering**
-- 🧠 Build **LLM applications and agentic workflows** with **LangChain**, **LangGraph**, and **Hugging Face Transformers**
-- 👁️ Develop **Computer Vision** systems with **YOLO**, **OpenCV**, and **MediaPipe**
-- 🔬 Train and fine-tune deep learning models in **PyTorch**
-- 🐳 Package and ship AI apps with **Docker** on **Linux**
+## 🔭 What I'm working on now
 
-### 🏆 Highlights
-- 🏅 **Huawei ICT Competition – Innovation Award (AI Track)**
-- 🏅 **VEX Robotics National Award**
+- **Multimodal models.** I recently joined an AI engineering team focused on multimodal models, and that is where most of my time goes.
+- **Evaluation and data for Arabic LLMs.** Benchmarking models, curating datasets, and checking data quality so the numbers mean something.
+- **Going deeper on LLM internals.** Working through transformer architectures and training techniques from the ground up, with research as the direction.
 
----
+## 🧩 Selected work
 
-<!--
-## 🚀 Featured Projects
+**At Elm** (production, closed source)
 
-| Project | What it does | Stack |
+| Work | What I did | Result |
 |---|---|---|
-| [Project name](https://github.com/AbdurahmanAlmuhammad/REPO) | One line on the problem it solves and the result | LangGraph · FastAPI |
-| [Project name](https://github.com/AbdurahmanAlmuhammad/REPO) | One line on the problem it solves and the result | YOLO · OpenCV |
-| [Project name](https://github.com/AbdurahmanAlmuhammad/REPO) | One line on the problem it solves and the result | PyTorch · Transformers |
+| **Legal RAG retrieval** | Designed the retrieval architecture (chunking, indexing, search strategy) for a legal-domain RAG system over Arabic regulatory documents, so it retrieves through legal reasoning instead of surface text similarity | Retrieval accuracy **63% → 92%**. Now powers 4+ legal AI products |
+| **Agentic evaluation loop for OCR** | Built a loop for the Nuha OCR vision-language model that generates synthetic documents, scores the output, surfaces weak areas, then aims new synthetic training data at those gaps | Ran the full cycle twice, each run feeding the next model version |
+| **Arabic LLM benchmarking** | Benchmarked Elm's Nuha Arabic LLMs (the general model and the Absher-assistant model) against leading open-source models and across internal versions | Tracks capability over time and guides development priorities |
 
----
--->
+**Projects**
 
-## 🛠 Tech Stack
+| Project | What it does | Result |
+|---|---|---|
+| **GlaucoVision** | Glaucoma detection from retinal fundus images: U-Net segmentation of the optic disc and cup, automated cup-to-disc ratio, and risk classification | **Dice 0.92**. 1st place of 16 teams, Samsung Innovation Campus (Misk Skills) |
+| **Real-time driver drowsiness detection** | Graduation project. MediaPipe facial landmarks feed a CNN eye-state classifier, deployed on NVIDIA Jetson with real-time fatigue alerts | **99%** eye-state accuracy. Over 2× the inference performance of a Raspberry Pi |
 
-### 🧠 LLMs, Agents & GenAI
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-4B2E83?style=for-the-badge&logo=langchain&logoColor=white)
-![Transformers](https://img.shields.io/badge/Hugging_Face_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+<!-- If any of these have a public repo, turn the name into a link: **[GlaucoVision](https://github.com/A-H01/REPO)** -->
 
-### 🔬 Deep Learning
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+## 🏆 Awards
 
-### 👁️ Computer Vision
-![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge&logo=google&logoColor=white)
+- 🥈 **2nd Place + Sustainability Innovation Award**, Huawei ICT Competition ME&CA 2024–25 (AI Innovation Track), Team CS2R, among 19 countries
+- 🥇 **1st Place of 16 teams**, Samsung Innovation Campus (Misk Skills), for GlaucoVision
+- 🥈 **2nd Place**, SANI Masar Program (Misk Foundation & SDAIA), for Mumakkin
+- 🏅 **VEX Robotics** National Award
 
-### 💬 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-FF8C00?style=for-the-badge&logo=mathworks&logoColor=white)
+## 🛠 Toolbox
 
-### 🚢 Deployment & Tools
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+| Area | Tools |
+|---|---|
+| **LLMs & agents** | ![LangChain](https://img.shields.io/badge/LangChain-1B2118?style=flat-square&logo=langchain&logoColor=8EF718) ![LangGraph](https://img.shields.io/badge/LangGraph-1B2118?style=flat-square&logo=langgraph&logoColor=8EF718) ![Deep Agents](https://img.shields.io/badge/Deep_Agents-1B2118?style=flat-square&logo=langchain&logoColor=8EF718) ![Transformers](https://img.shields.io/badge/Transformers-1B2118?style=flat-square&logo=huggingface&logoColor=8EF718) |
+| **Methods** | RAG · agentic systems · LLM evaluation and benchmarking · synthetic data generation · vision-language models · fine-tuning |
+| **Deep learning & vision** | ![PyTorch](https://img.shields.io/badge/PyTorch-1B2118?style=flat-square&logo=pytorch&logoColor=8EF718) ![YOLO](https://img.shields.io/badge/YOLO-1B2118?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-1B2118?style=flat-square&logo=opencv&logoColor=8EF718) ![MediaPipe](https://img.shields.io/badge/MediaPipe-1B2118?style=flat-square&logo=mediapipe&logoColor=8EF718) ![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson-1B2118?style=flat-square&logo=nvidia&logoColor=8EF718) |
+| **Languages & tools** | ![Python](https://img.shields.io/badge/Python-1B2118?style=flat-square&logo=python&logoColor=8EF718) ![Java](https://img.shields.io/badge/Java-1B2118?style=flat-square&logo=openjdk&logoColor=8EF718) ![Docker](https://img.shields.io/badge/Docker-1B2118?style=flat-square&logo=docker&logoColor=8EF718) ![Linux](https://img.shields.io/badge/Linux-1B2118?style=flat-square&logo=linux&logoColor=8EF718) ![Git](https://img.shields.io/badge/Git-1B2118?style=flat-square&logo=git&logoColor=8EF718) |
 
----
-
-## 🌐 Connect with Me
-
-<a href="https://linkedin.com/in/almuhammad" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-</a>
-<a href="mailto:almuhammad.ab@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
-</a>
-
-
-</div>
+<sub>Bachelor of Computer Engineering, King Saud University (2025), Second Class Honors.</sub>
