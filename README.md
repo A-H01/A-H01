@@ -7,43 +7,15 @@
 
 </div>
 
-I'm an **AI Engineer at Elm**, building production generative AI for **Arabic, legal, and government** domains. Most of my work is the part between a model and a product people can trust: retrieval that follows legal reasoning, evaluation loops that find where a model is weak, and the data that fixes it.
+I'm an **AI Engineer**, building production generative AI for **Arabic, legal, and government** domains. Most of my work: retrieval that follows legal reasoning, evaluation loops that find where a model is weak, and the data that fixes it.
 
-<div align="center">
-<table>
-<tr>
-<td align="center" width="25%"><h3>63% → 92%</h3><sub>retrieval accuracy on a<br/>legal RAG system</sub></td>
-<td align="center" width="25%"><h3>4+</h3><sub>legal AI products running<br/>on that retrieval layer</sub></td>
-<td align="center" width="25%"><h3>0.92 Dice</h3><sub>optic disc and cup<br/>segmentation, GlaucoVision</sub></td>
-<td align="center" width="25%"><h3>1st of 16</h3><sub>teams, Samsung<br/>Innovation Campus</sub></td>
-</tr>
-</table>
-</div>
 
 ## 🔭 What I'm working on now
 
-- **Multimodal models.** I recently joined an AI engineering team focused on multimodal models, and that is where most of my time goes.
-- **Evaluation and data for Arabic LLMs.** Benchmarking models, curating datasets, and checking data quality so the numbers mean something.
-- **Going deeper on LLM internals.** Working through transformer architectures and training techniques from the ground up, with research as the direction.
+- **Arabic LLM.** Working through transformer architectures and training techniques, with research as the direction.
+- **Evaluation and data for Arabic LLMs.** Benchmarking models, curating datasets, and checking data quality.
+- **Multimodal models.**
 
-## 🧩 Selected work
-
-**At Elm** (production, closed source)
-
-| Work | What I did | Result |
-|---|---|---|
-| **Legal RAG retrieval** | Designed the retrieval architecture (chunking, indexing, search strategy) for a legal-domain RAG system over Arabic regulatory documents, so it retrieves through legal reasoning instead of surface text similarity | Retrieval accuracy **63% → 92%**. Now powers 4+ legal AI products |
-| **Agentic evaluation loop for OCR** | Built a loop for the Nuha OCR vision-language model that generates synthetic documents, scores the output, surfaces weak areas, then aims new synthetic training data at those gaps | Ran the full cycle twice, each run feeding the next model version |
-| **Arabic LLM benchmarking** | Benchmarked Elm's Nuha Arabic LLMs (the general model and the Absher-assistant model) against leading open-source models and across internal versions | Tracks capability over time and guides development priorities |
-
-**Projects**
-
-| Project | What it does | Result |
-|---|---|---|
-| **GlaucoVision** | Glaucoma detection from retinal fundus images: U-Net segmentation of the optic disc and cup, automated cup-to-disc ratio, and risk classification | **Dice 0.92**. 1st place of 16 teams, Samsung Innovation Campus (Misk Skills) |
-| **Real-time driver drowsiness detection** | Graduation project. MediaPipe facial landmarks feed a CNN eye-state classifier, deployed on NVIDIA Jetson with real-time fatigue alerts | **99%** eye-state accuracy. Over 2× the inference performance of a Raspberry Pi |
-
-<!-- If any of these have a public repo, turn the name into a link: **[GlaucoVision](https://github.com/A-H01/REPO)** -->
 
 ## 🏆 Awards
 
